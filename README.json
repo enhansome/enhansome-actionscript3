@@ -2802,7 +2802,7 @@
                 "open_issues": 0,
                 "owner": "zxing",
                 "repo": "zxing",
-                "stars": 34232,
+                "stars": 34327,
                 "topics": [
                   "android",
                   "barcode",
@@ -5941,7 +5941,7 @@
                 "open_issues": 122,
                 "owner": "mikechambers",
                 "repo": "as3corelib",
-                "stars": 1505,
+                "stars": 1506,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:48:13.693Z"
@@ -7954,7 +7954,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T08:55:37.753Z",
+    "last_updated": "2026-11-29T08:48:53.097Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome libraries and components for ActionScript 3 and Adobe AIR.",
