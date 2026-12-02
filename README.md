@@ -264,7 +264,7 @@ Contributions welcome. To add a useful project simply create an [Issue](https://
 
 #### QR Code
 
-* [Zxing AS3](https://github.com/zxing/zxing/tree/c1df162b95e07928afbd4830798cc1408af1ac67/actionscript) ⭐ 34,373 | 🐛 0 | 🌐 Java | 📅 2026-11-28 - QR code detection and generation ([docs](https://zxing.github.io/zxing/)).
+* [Zxing AS3](https://github.com/zxing/zxing/tree/c1df162b95e07928afbd4830798cc1408af1ac67/actionscript) ⭐ 34,374 | 🐛 0 | 🌐 Java | 📅 2026-11-28 - QR code detection and generation ([docs](https://zxing.github.io/zxing/)).
 * [AS3-qrcode-encoder](https://github.com/jbpin/as3-qrcode-encoder) ⭐ 90 | 🐛 3 | 🌐 ActionScript | 📅 2016-08-18 - QR code encoder in as3.
 * [qrcode-as](https://github.com/yanbe/qrcode-as) ⭐ 29 | 🐛 1 | 🌐 ActionScript | 📅 2011-10-31 - QR Code reader which supports webcam on Windows, Mac and Linux.
 
@@ -605,7 +605,7 @@ Contributions welcome. To add a useful project simply create an [Issue](https://
 
 #### Multimedia ANE
 
-* [WebView (Tuarua)](https://github.com/tuarua/WebViewANE) ⭐ 189 | 🐛 10 | 🌐 ActionScript | 📅 2026-07-01 - Modern WebView for OSX 10.10+, Windows Desktop, iOS 9.0+ and Android 21+. Uses CEF (Chromium Embedded Framework) on Windows, WKWebView on iOS/OSX, and WebView on Android.
+* [WebView (Tuarua)](https://github.com/tuarua/WebViewANE) ⭐ 190 | 🐛 10 | 🌐 ActionScript | 📅 2026-07-01 - Modern WebView for OSX 10.10+, Windows Desktop, iOS 9.0+ and Android 21+. Uses CEF (Chromium Embedded Framework) on Windows, WKWebView on iOS/OSX, and WebView on Android.
 * [QR-zbar](https://github.com/saumitrabhave/qr-zbar-ane) ⭐ 84 | 🐛 14 | 🌐 ActionScript | 📅 2020-07-24 - ANE for QR Code Reader.
 * [AVANE](https://github.com/tuarua/AVANE) ⚠️ Archived - For building video encoding applications using FFmpeg.
 * [WebView (FlashLab)](https://github.com/myflashlab/webView-ANE) ⚠️ Archived - Replacement for StageWebView, allows calling Javascript functions from AIR.
@@ -674,4 +674,4 @@ Contributions welcome. To add a useful project simply create an [Issue](https://
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
