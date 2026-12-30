@@ -6,7 +6,7 @@
 
 [Adobe AIR](https://en.wikipedia.org/wiki/Adobe_AIR) provides a single set of APIs to build cross-platform desktop/mobile applications and games. [ActionScript 3](https://en.wikipedia.org/wiki/ActionScript) is the programming language for AIR. Powerful native functionality such as file system, SQLite, sensors are included by default. To add missing functionality, you can build ANEs (Air Native Extensions) coded in the native language (eg VC++ for Windows, Java for Android, Swift/Objective-C for iOS). To build mobile apps/games with GPU-rendered graphics, use the [Starling](https://gamua.com/starling/) framework and optionally the [Feathers UI](https://feathersui.com/). Adobe AIR is very popular in the mobile gaming space.
 
-Contributions welcome. To add a useful project simply create an [Issue](https://github.com/hgupta9/awesome-actionscript3/issues) ⭐ 278 | 🐛 2 | 📅 2022-11-12.
+Contributions welcome. To add a useful project simply create an [Issue](https://github.com/hgupta9/awesome-actionscript3/issues) ⭐ 279 | 🐛 2 | 📅 2022-11-12.
 
 ## Contents
 
@@ -64,13 +64,13 @@ Contributions welcome. To add a useful project simply create an [Issue](https://
 #### ANE Dev Tools
 
 * [Swift-IOS-ANE](https://github.com/tuarua/Swift-IOS-ANE) ⭐ 63 | 🐛 0 | 🌐 Swift | 📅 2026-01-31 - ANE starter kit written in Swift 3 for iOS 10 .
-* [FreSharp](https://github.com/tuarua/FreSharp) ⭐ 51 | 🐛 2 | 🌐 C# | 📅 2020-10-18 - Build ANEs using C# with this C# wrapper for FlashRuntimeExtensions .
+* [FreSharp](https://github.com/tuarua/FreSharp) ⭐ 50 | 🐛 2 | 🌐 C# | 📅 2020-10-18 - Build ANEs using C# with this C# wrapper for FlashRuntimeExtensions .
 
 ## Frameworks
 
 #### MVC Frameworks
 
-* [Robotlegs](https://github.com/robotlegs/robotlegs-framework) ⭐ 962 | 🐛 19 | 🌐 ActionScript | 📅 2020-06-16 - Dependency injection, module/view/command management framework for Flash.
+* [Robotlegs](https://github.com/robotlegs/robotlegs-framework) ⭐ 959 | 🐛 19 | 🌐 ActionScript | 📅 2020-06-16 - Dependency injection, module/view/command management framework for Flash.
 * [StarlingMVC](https://github.com/CreativeBottle/starlingMVC) ⭐ 125 | 🐛 10 | 🌐 ActionScript | 📅 2017-04-24 - IOC Framework for Starling based games.
 * [PureMVC](https://github.com/PureMVC/puremvc-as3-standard-framework) ⭐ 124 | 🐛 1 | 🌐 HTML | 📅 2018-10-27 - Industry-standard MVC framework for Flash ([multicore](https://github.com/PureMVC/puremvc-as3-multicore-framework) ⭐ 56 | 🐛 0 | 🌐 HTML | 📅 2018-10-27).
 * [Hummingbird](https://github.com/flashapi/hummingbird) ⚠️ Archived - Build and deploy robust MVC applications for AS3, Mobile and the Starling Framework.
@@ -80,11 +80,11 @@ Contributions welcome. To add a useful project simply create an [Issue](https://
 
 #### UI Frameworks
 
-* [Starling](https://gamua.com/starling/) - High-performance 2D graphics engine built on Stage3D. API identical to Flash API. ([github](https://github.com/Gamua/Starling-Framework) ⭐ 3,131 | 🐛 96 | 🌐 ActionScript | 📅 2026-10-10, [help](http://wiki.starling-framework.org/start)).
-* [Feathers UI](https://feathersui.com/) - User interface components for Starling Framework ([github](https://github.com/BowlerHatLLC/feathers) ⭐ 913 | 🐛 169 | 🌐 ActionScript | 📅 2026-08-20, [help](https://feathersui.com/help/index.html)).
-* [Swiz](https://github.com/swiz/swiz-framework) ⭐ 225 | 🐛 18 | 🌐 ActionScript | 📅 2013-06-19 - Brutally simple micro-architecture for creating RIAs with AS3 and Adobe Flex.
+* [Starling](https://gamua.com/starling/) - High-performance 2D graphics engine built on Stage3D. API identical to Flash API. ([github](https://github.com/Gamua/Starling-Framework) ⭐ 3,146 | 🐛 96 | 🌐 ActionScript | 📅 2026-12-11, [help](http://wiki.starling-framework.org/start)).
+* [Feathers UI](https://feathersui.com/) - User interface components for Starling Framework ([github](https://github.com/BowlerHatLLC/feathers) ⭐ 912 | 🐛 169 | 🌐 ActionScript | 📅 2026-08-20, [help](https://feathersui.com/help/index.html)).
+* [Swiz](https://github.com/swiz/swiz-framework) ⭐ 224 | 🐛 18 | 🌐 ActionScript | 📅 2013-06-19 - Brutally simple micro-architecture for creating RIAs with AS3 and Adobe Flex.
 * [Elastic-Lists](https://github.com/MoritzStefaner/Elastic-Lists) ⭐ 108 | 🐛 5 | 🌐 ActionScript | 📅 2011-06-03 - Fluid and powerful interface for facet browsing.
-* [AS3Commons UI](https://github.com/AS3Commons/as3commons-ui) ⭐ 61 | 🐛 2 | 🌐 ActionScript | 📅 2011-12-21 - Layouting, focus and keyboard management framework.
+* [AS3Commons UI](https://github.com/AS3Commons/as3commons-ui) ⭐ 62 | 🐛 2 | 🌐 ActionScript | 📅 2011-12-21 - Layouting, focus and keyboard management framework.
 * [Flow](https://github.com/artman/Flow) ⭐ 29 | 🐛 0 | 🌐 ActionScript | 📅 2014-08-30 - Layout, effects, data binding and remoting framework to be used instead of Flex.
 * [Hiddenwood](https://github.com/raweden/Project-Hiddenwood) ⚠️ Archived - User interface library developed for a web app project, written in AS3 and in a MVC pattern.
 * [Apache Flex®](https://flex.apache.org/) - The Apache Flex® SDK is the evolution of the popular Adobe Flex SDK. The Apache Flex® SDK is an application development framework for easily building Flash-based applications for mobile devices, web browsers, and desktop platforms.
@@ -96,7 +96,7 @@ Contributions welcome. To add a useful project simply create an [Issue](https://
 * [FlashPunk](https://github.com/useflashpunk/FlashPunk) ⭐ 395 | 🐛 69 | 🌐 ActionScript | 📅 2016-03-31 - Framework to build 2D games. Provides graphics, events, inputs, animation, etc.
 * [StarlingPunk](https://github.com/asaia/StarlingPunk) ⭐ 138 | 🐛 6 | 🌐 ActionScript | 📅 2017-04-17 - Framework built on Starling to add structure and organization to your game projects.
 * [YCanvas](https://github.com/jozefchutka/YCanvas) ⭐ 116 | 🐛 3 | 🌐 ActionScript | 📅 2014-12-15 - High-performance 2D tile renderer and world map renderer.
-* [IsoHill](https://github.com/jadbox/IsoHill-Game-Engine) ⭐ 102 | 🐛 1 | 🌐 ActionScript | 📅 2012-08-30 - GPU-based Isometric engine built on Starling, with TILED map parser, layers, etc ([website](http://www.isohill.com/)).
+* [IsoHill](https://github.com/jadbox/IsoHill-Game-Engine) ⭐ 101 | 🐛 1 | 🌐 ActionScript | 📅 2012-08-30 - GPU-based Isometric engine built on Starling, with TILED map parser, layers, etc ([website](http://www.isohill.com/)).
 * [Pixelizer](https://github.com/johanp/Pixelizer) ⭐ 53 | 🐛 20 | 🌐 ActionScript | 📅 2013-01-05 - Component based game engine to build 2D games. Provides rendering, animation, input, etc.
 * [AS3isolib](https://github.com/as3isolib/as3isolib.v1) ⭐ 40 | 🐛 0 | 🌐 HTML | 📅 2015-03-20 - Isometric Library developed to assist in creating isometrically projected games.
 * [Tetragon](https://github.com/NothingInteractive/tetragon) ⭐ 32 | 🐛 0 | 🌐 ActionScript | 📅 2013-10-25 - Cross-platform framework to build any kind of game. Provides resource management, debugging facilities, multi-locale support, layered extendability, a game-oriented data structure, and more.
@@ -107,7 +107,7 @@ Contributions welcome. To add a useful project simply create an [Issue](https://
 #### 3D Frameworks
 
 * [Away3D](https://github.com/away3d/away3d-core-fp11) ⭐ 642 | 🐛 111 | 🌐 ActionScript | 📅 2024-06-03 - Open-source GPU-accelerated 3D engine for Flash Player 11+ ([examples](https://github.com/away3d/away3d-examples-fp11) ⭐ 101 | 🐛 7 | 🌐 ActionScript | 📅 2015-05-29).
-* [Alternativa3D](https://github.com/AlternativaPlatform/Alternativa3D) ⭐ 380 | 🐛 19 | 🌐 ActionScript | 📅 2024-05-03 - Alternativa3D GPU accelerated 3D engine ([examples](https://github.com/AlternativaPlatform/Alternativa3DExamples) ⭐ 35 | 🐛 1 | 🌐 ActionScript | 📅 2012-10-23).
+* [Alternativa3D](https://github.com/AlternativaPlatform/Alternativa3D) ⭐ 379 | 🐛 19 | 🌐 ActionScript | 📅 2024-05-03 - Alternativa3D GPU accelerated 3D engine ([examples](https://github.com/AlternativaPlatform/Alternativa3DExamples) ⭐ 35 | 🐛 1 | 🌐 ActionScript | 📅 2012-10-23).
 * [Away3D OpenFL](https://github.com/away3d/away3d-core-openfl) ⭐ 165 | 🐛 29 | 🌐 Haxe | 📅 2017-03-14 - Away3D for Neko, HTML5 and native CPP. ([examples](https://github.com/away3d/away3d-examples-openfl) ⭐ 40 | 🐛 4 | 🌐 Haxe | 📅 2015-09-04).
 * [AwayPhysics FP11](https://github.com/away3d/awayphysics-core-fp11) ⭐ 115 | 🐛 13 | 🌐 C++ | 📅 2013-11-07 - Away Physics - 3D physics library for the Away3D FP 11 ([examples](https://github.com/away3d/awayphysics-examples-fp11) ⭐ 57 | 🐛 0 | 🌐 ActionScript | 📅 2013-02-24).
 * [Zen3D](https://github.com/hgupta9/Zen3D) ⭐ 6 | 🐛 0 | 🌐 ActionScript | 📅 2017-06-29 - High-performance 3D engine for Adobe Flash & AIR (GPU based).
@@ -116,7 +116,7 @@ Contributions welcome. To add a useful project simply create an [Issue](https://
 
 #### Animation
 
-* [GreenSock GSAP](https://greensock.com/gsap-as) - The industry-standard animation library for Flash (TweenLite, TweenMax) ([github](https://github.com/greensock/GreenSock-AS3) ⭐ 427 | 🐛 3 | 🌐 ActionScript | 📅 2019-05-29).
+* [GreenSock GSAP](https://greensock.com/gsap-as) - The industry-standard animation library for Flash (TweenLite, TweenMax) ([github](https://github.com/greensock/GreenSock-AS3) ⭐ 428 | 🐛 3 | 🌐 ActionScript | 📅 2019-05-29).
 * [StarlingGAFPlayer](https://github.com/zenrobin/StarlingGAFPlayer) ⭐ 1 | 🐛 0 | 🌐 ActionScript | 📅 2016-05-24 - Play back GAF animations using Starling (animations authored in Flash Pro).
 * [GTween](http://gskinner.com/libraries/gtween/) - Small but robust library for programmatic tweening, animation, and transitions.
 * [DragonBones](http://dragonbones.github.io/) - High-speed skeletal animation using Starling, and tools to export animations from Flash Pro.
@@ -125,7 +125,7 @@ Contributions welcome. To add a useful project simply create an [Issue](https://
 
 #### Signals
 
-* [AS3-signals](https://github.com/robertpenner/as3-signals) ⭐ 1,063 | 🐛 9 | 🌐 ActionScript | 📅 2025-05-19 - New approach for AS3 events inspired by C# events and signals/slots in Qt.
+* [AS3-signals](https://github.com/robertpenner/as3-signals) ⭐ 1,060 | 🐛 9 | 🌐 ActionScript | 📅 2025-05-19 - New approach for AS3 events inspired by C# events and signals/slots in Qt.
 * [react-as3](https://github.com/tconkling/react-as3) ⭐ 33 | 🐛 0 | 🌐 ActionScript | 📅 2018-08-18 - Signals/slots and functional reactive programming library.
 * [Fa-as3](https://github.com/fabrikagency/fa-as3) ⭐ 9 | 🐛 0 | 🌐 ActionScript | 📅 2009-06-22 - Write less, do more framework, modeled like jQuery.
 * [Signaller](https://github.com/whitered/Signaller) ⭐ 2 | 🐛 0 | 🌐 ActionScript | 📅 2010-04-28 - Signals implementation with restricted rights for dispatching.
@@ -139,9 +139,9 @@ Contributions welcome. To add a useful project simply create an [Issue](https://
 #### Unit Testing
 
 * [Flexunit](https://github.com/flexunit/flexunit) ⭐ 271 | 🐛 2 | 🌐 ActionScript | 📅 2014-01-16 - FlexUnit project for Actionscript 3 and Flex projects.
-* [hamcrest-as3](https://github.com/drewbourne/hamcrest-as3) ⭐ 176 | 🐛 21 | 🌐 ActionScript | 📅 2012-03-21 - Matcher objects allowing 'match' rules to be defined declaratively.
+* [hamcrest-as3](https://github.com/drewbourne/hamcrest-as3) ⭐ 175 | 🐛 21 | 🌐 ActionScript | 📅 2012-03-21 - Matcher objects allowing 'match' rules to be defined declaratively.
 * [ASunit](https://github.com/patternpark/asunit) ⭐ 48 | 🐛 0 | 🌐 ActionScript | 📅 2011-11-04 - The only unit test framework that supports Flash Players 6, 7, 8, 9 and 10.
-* [RobotEyes](https://github.com/Stray/RobotEyes) ⭐ 48 | 🐛 0 | 🌐 ActionScript | 📅 2010-12-08 - End-to-end testing for TDD. Hybrid of WindowLicker and Drew Bourne's Mockolate.
+* [RobotEyes](https://github.com/Stray/RobotEyes) ⭐ 47 | 🐛 0 | 🌐 ActionScript | 📅 2010-12-08 - End-to-end testing for TDD. Hybrid of WindowLicker and Drew Bourne's Mockolate.
 * [AS3spec](https://github.com/f1337/as3spec) ⭐ 20 | 🐛 1 | 🌐 ActionScript | 📅 2010-01-14 - Tiny BDD framework for AS3, inspired by Bacon and RSpec.
 * [expect.as](https://github.com/krzysztof-o/expect.as) ⭐ 10 | 🐛 0 | 🌐 ActionScript | 📅 2015-02-11 - BDD-style assertion library for ActionScript 3.
 * [AS3unit](https://github.com/Hoten/as3unit) ⭐ 4 | 🐛 0 | 🌐 ActionScript | 📅 2015-02-09 - Unit testing framework for ActionScript 3.
@@ -162,18 +162,18 @@ Contributions welcome. To add a useful project simply create an [Issue](https://
 #### Starling Components
 
 * [Google Maps](https://github.com/ZwickTheGreat/feathers-maps) ⭐ 61 | 🐛 2 | 🌐 ActionScript | 📅 2016-04-20 - Google Maps for Starling, optimized for mobile devices.
-* [TabbedApplication](https://github.com/pol2095/Feathers-Extension-Tabbed-Application) ⭐ 11 | 🐛 0 | 🌐 ActionScript | 📅 2017-10-28 - View-based navigation model with swipe to navigate tabs.
+* [TabbedApplication](https://github.com/pol2095/Feathers-Extension-Tabbed-Application) ⭐ 10 | 🐛 0 | 🌐 ActionScript | 📅 2017-10-28 - View-based navigation model with swipe to navigate tabs.
 * [Canvas](https://github.com/pol2095/Feathers-Extension-Canvas) ⭐ 9 | 🐛 0 | 🌐 ActionScript | 📅 2017-03-14 - Supports basic vector drawing functionality.
 * [DataTree](https://github.com/pol2095/Feathers-Extension-Tree) ⭐ 8 | 🐛 0 | 🌐 ActionScript | 📅 2019-03-03 - Displays hierarchical data arranged as an expandable tree.
 * [DataGrid](https://github.com/pol2095/Feathers-Extension-DataGrid) ⭐ 7 | 🐛 0 | 🌐 ActionScript | 📅 2019-03-09 - Displays a datagrid with column headings and smooth scrolling.
 * [CircleProgress](https://github.com/pol2095/Feathers-Extension-CircleProgress) ⭐ 6 | 🐛 0 | 🌐 ActionScript | 📅 2021-05-09 - Displays progress using a radial progressbar.
-* [ZoomableControl](https://github.com/pol2095/Feathers-Extension-ZoomableControl) ⭐ 4 | 🐛 0 | 🌐 ActionScript | 📅 2016-12-20 - Allows a pinch to zoom using the multitouch inputs.
+* [ZoomableControl](https://github.com/pol2095/Feathers-Extension-ZoomableControl) ⭐ 3 | 🐛 0 | 🌐 ActionScript | 📅 2016-12-20 - Allows a pinch to zoom using the multitouch inputs.
 * [Toaster](https://github.com/pol2095/Feathers-Extension-Toaster) ⭐ 3 | 🐛 0 | 🌐 ActionScript | 📅 2019-03-03 - Simple feedback about an operation in a small popup. .
 
 #### Layout
 
 * [TransformTool](https://github.com/senocular/TransformTool) ⭐ 77 | 🐛 5 | 🌐 ActionScript | 📅 2024-10-03 - Free Transform Tool (AS, JS) for manipulating objects in 2D space.
-* [xrope](https://github.com/evan-liu/xrope) ⭐ 34 | 🐛 0 | 🌐 ActionScript | 📅 2015-04-20 - Simple layout library for native AS3 display objects.
+* [xrope](https://github.com/evan-liu/xrope) ⭐ 35 | 🐛 0 | 🌐 ActionScript | 📅 2015-04-20 - Simple layout library for native AS3 display objects.
 * [Adobe TLF](https://github.com/apache/flex-tlf) ⭐ 30 | 🐛 1 | 🌐 ActionScript | 📅 2026-05-15 - Adobe/Apache Flex Text Layout Framework (TLF).
 * [miglayout-as](https://github.com/develar/miglayout-as) ⭐ 16 | 🐛 2 | 🌐 ActionScript | 📅 2012-12-13 - Port of MigLayout, a superbly versatile Flash/Flex/FlashCocoa (SWT/Swing/JavaFX) layout manager.
 * [TinyTLF](https://github.com/joelhooks/tinytlf) ⭐ 11 | 🐛 0 | 🌐 ActionScript | 📅 2010-06-19 - Versatile text layout framework built on top of the Flash Text Engine for Flash/Flex.
@@ -247,8 +247,8 @@ Contributions welcome. To add a useful project simply create an [Issue](https://
 
 #### Particle
 
-* [Starling-Particles](https://github.com/Gamua/Starling-Extension-Particle-System) ⭐ 324 | 🐛 1 | 🌐 ActionScript | 📅 2024-07-25 - Particle system for the Starling framework, compatible with the "Particle Designer" from 71squared.com.
-* [Flint](https://github.com/richardlord/Flint) ⭐ 260 | 🐛 0 | 🌐 ActionScript | 📅 2017-04-16 - Particle Engine for Flash and Flex.
+* [Starling-Particles](https://github.com/Gamua/Starling-Extension-Particle-System) ⭐ 323 | 🐛 1 | 🌐 ActionScript | 📅 2024-07-25 - Particle system for the Starling framework, compatible with the "Particle Designer" from 71squared.com.
+* [Flint](https://github.com/richardlord/Flint) ⭐ 259 | 🐛 0 | 🌐 ActionScript | 📅 2017-04-16 - Particle Engine for Flash and Flex.
 * [SAP](https://github.com/gonchar/SAP) ⭐ 44 | 🐛 2 | 🌐 ActionScript | 📅 2017-04-25 - Particle System for Starling.
 * [Desuade Partigen](http://desuade.com/partigen) - Desuade Partigen particle generation system ([github](https://github.com/andrewfitz/desuade) ⚠️ Archived).
 * [Angulex](https://github.com/cosmindolha/ParticleDesigner) ⭐ 10 | 🐛 0 | 🌐 ActionScript | 📅 2016-01-11 - Particle Designer for the Starling framework (ActionScript 3).
@@ -264,7 +264,7 @@ Contributions welcome. To add a useful project simply create an [Issue](https://
 
 #### QR Code
 
-* [Zxing AS3](https://github.com/zxing/zxing/tree/c1df162b95e07928afbd4830798cc1408af1ac67/actionscript) ⭐ 34,374 | 🐛 0 | 🌐 Java | 📅 2026-11-28 - QR code detection and generation ([docs](https://zxing.github.io/zxing/)).
+* [Zxing AS3](https://github.com/zxing/zxing/tree/c1df162b95e07928afbd4830798cc1408af1ac67/actionscript) ⭐ 34,420 | 🐛 1 | 🌐 Java | 📅 2026-12-30 - QR code detection and generation ([docs](https://zxing.github.io/zxing/)).
 * [AS3-qrcode-encoder](https://github.com/jbpin/as3-qrcode-encoder) ⭐ 90 | 🐛 3 | 🌐 ActionScript | 📅 2016-08-18 - QR code encoder in as3.
 * [qrcode-as](https://github.com/yanbe/qrcode-as) ⭐ 29 | 🐛 1 | 🌐 ActionScript | 📅 2011-10-31 - QR Code reader which supports webcam on Windows, Mac and Linux.
 
@@ -274,7 +274,7 @@ Contributions welcome. To add a useful project simply create an [Issue](https://
 * [Standingwave3](https://github.com/maxl0rd/standingwave3) ⭐ 160 | 🐛 18 | 🌐 ActionScript | 📅 2012-12-20 - Dynamic audio library.
 * [SoundAS](https://github.com/treefortress/SoundAS) ⭐ 139 | 🐛 11 | 🌐 ActionScript | 📅 2023-10-02 - Modern & lightweight sound manager for AS3.
 * [SiON](https://github.com/keim/SiON) ⭐ 121 | 🐛 0 | 🌐 ActionScript | 📅 2021-08-27 - Flash Software Synthesizer.
-* [AS3sfxr](https://github.com/SFBTom/as3sfxr) ⭐ 100 | 🐛 4 | 🌐 ActionScript | 📅 2015-03-14 - Port of sfxr from C++ to AS3, using the new sound and file capabilities of Flash Player 10.
+* [AS3sfxr](https://github.com/SFBTom/as3sfxr) ⭐ 101 | 🐛 4 | 🌐 ActionScript | 📅 2015-03-14 - Port of sfxr from C++ to AS3, using the new sound and file capabilities of Flash Player 10.
 * [Soundtouch-as3](https://github.com/also/soundtouch-as3) ⭐ 62 | 🐛 2 | 🌐 ActionScript | 📅 2010-04-05 - AS3 Port of the SoundTouch Sound Processing Library.
 * [Flod](https://github.com/photonstorm/Flod) ⭐ 55 | 🐛 2 | 🌐 ActionScript | 📅 2012-05-05 - Amiga SoundTracker (MOD) and FastTracker (XM) Replay Library.
 * [AS3-Sound-Manager](https://github.com/GrupoW/as3-Sound-Manager) ⭐ 17 | 🐛 3 | 🌐 ActionScript | 📅 2011-05-10- Upgraded version of the Sound Manager Class from Matt Przybylski.
@@ -287,7 +287,7 @@ Contributions welcome. To add a useful project simply create an [Issue](https://
 #### Video Player
 
 * [Flowplayer](https://github.com/flowplayer/flash) ⚠️ Archived - Flowplayer Flash, the video player for the Web.
-* [F4player](https://github.com/gokercebeci/f4player) ⭐ 117 | 🐛 7 | 🌐 ActionScript | 📅 2018-12-25 - Open Source AS3 Flash Video Player.
+* [F4player](https://github.com/gokercebeci/f4player) ⭐ 117 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-29 - Open Source AS3 Flash Video Player.
 * [OSFlashVideoPlayer](https://github.com/FlashJunior/OSFlashVideoPlayer) ⭐ 108 | 🐛 19 | 🌐 ActionScript | 📅 2012-01-03 - Open source flash video player.
 * [dashas](https://github.com/castlabs/dashas) ⚠️ Archived - MPEG-DASH player written in ActionScript.
 * [hlsplayer](https://github.com/erlyvideo/hlsplayer) ⭐ 59 | 🐛 4 | 🌐 ActionScript | 📅 2013-03-04 - HLS player for OSMF flash framework.
@@ -353,7 +353,7 @@ Contributions welcome. To add a useful project simply create an [Issue](https://
 
 * [Fcss](https://github.com/theflashbum/fcss) ⭐ 82 | 🐛 13 | 🌐 ActionScript | 📅 2011-02-24 - Flash Cascading StyleSheet Library.
 * [Stylekit-as3](https://github.com/videojuicer/stylekit-as3) ⭐ 36 | 🐛 1 | 🌐 ActionScript | 📅 2012-05-15 -  Skinnable user interfaces using CSS3.
-* [Jakute-CSS](https://github.com/kakenbok/Jakute-Styling-Engine) ⭐ 10 | 🐛 1 | 🌐 ActionScript | 📅 2011-12-21 - Jakute is a CSS framework for ActionScript/Flash.
+* [Jakute-CSS](https://github.com/kakenbok/Jakute-Styling-Engine) ⭐ 11 | 🐛 1 | 🌐 ActionScript | 📅 2011-12-21 - Jakute is a CSS framework for ActionScript/Flash.
 * [Sass4as](https://github.com/jeremyruppel/sass4as) ⭐ 4 | 🐛 0 | 🌐 ActionScript | 📅 2010-08-25 - Syntactically Awesome Stylesheets for ActionScript 3.
 * [AS3csslib](https://github.com/heyfrench/as3csslib) ⭐ 1 | 🐛 0 | 🌐 ActionScript | 📅 2015-07-13 - CSS3 parser, selector and style engine for ActionScript 3.0.
 * [CSS.as](https://gist.github.com/trxcllnt/1161266) - Single-file CSS parser, part of TinyTLF project.
@@ -418,7 +418,7 @@ Contributions welcome. To add a useful project simply create an [Issue](https://
 
 * [AS3swf](https://github.com/claus/as3swf) ⚠️ Archived - Low level library to parse, create, modify and publish SWF files.
 * [SWFWire](https://github.com/magicalhobo/SWFWire) ⭐ 254 | 🐛 21 | 🌐 ActionScript | 📅 2018-09-10 - SWF Decompiler and Inspector Tools.
-* [AS3abc](https://github.com/imcj/as3abc) ⭐ 5 | 🐛 0 | 🌐 ActionScript | 📅 2012-02-03 - Low level library to parse, create, modify and publish ABC (Actionscript Block Code) files.
+* [AS3abc](https://github.com/imcj/as3abc) ⭐ 6 | 🐛 0 | 🌐 ActionScript | 📅 2012-02-03 - Low level library to parse, create, modify and publish ABC (Actionscript Block Code) files.
 * [Abc-abstraction](https://github.com/krilnon/abc-abstraction) - Allows ABC to be analyzed, manipulated, packaged back into an SWF, and run.
 
 #### SVG
@@ -441,7 +441,7 @@ Contributions welcome. To add a useful project simply create an [Issue](https://
 
 #### Data Loader
 
-* [GreenSock LoaderMax](https://github.com/greensock/GreenSock-AS3) ⭐ 427 | 🐛 3 | 🌐 ActionScript | 📅 2019-05-29 - Provides an easy and powerful way to load assets at runtime.
+* [GreenSock LoaderMax](https://github.com/greensock/GreenSock-AS3) ⭐ 428 | 🐛 3 | 🌐 ActionScript | 📅 2019-05-29 - Provides an easy and powerful way to load assets at runtime.
 * [BulkLoader](https://github.com/arthur-debert/BulkLoader) ⭐ 269 | 🐛 10 | 🌐 ActionScript | 📅 2015-08-31 - Bulk asset loading library for Actionscript.
 * [AssetLoader](https://github.com/Matan/AssetLoader) ⭐ 117 | 🐛 3 | 🌐 ActionScript | 📅 2013-02-22 - Multi-file/asset loader for AS3 built on AS3Signals.
 
@@ -478,18 +478,18 @@ Contributions welcome. To add a useful project simply create an [Issue](https://
 #### P2P
 
 * [ArcusNode](https://github.com/OpenRTMFP/ArcusNode) ⭐ 174 | 🐛 10 | 🌐 ActionScript | 📅 2017-07-08 - RTMFP Rendevouz Service For Peer Assisted Networking With Adobe Flash on Node JS.
-* [HydraP2P](https://github.com/devboy/HydraP2P) ⭐ 92 | 🐛 1 | 🌐 ActionScript | 📅 2011-04-18 - Simplifies the peer-to-peer API introduced in Flash Player 10.1.
-* [HLS-P2P](https://github.com/lava-tech/hls-p2p) ⭐ 89 | 🐛 1 | 🌐 ActionScript | 📅 2016-05-06 - Flash OSMF based hybrid cdn\&p2p hls solution.
+* [HLS-P2P](https://github.com/lava-tech/hls-p2p) ⭐ 88 | 🐛 1 | 🌐 ActionScript | 📅 2016-05-06 - Flash OSMF based hybrid cdn\&p2p hls solution.
 * [NetGrouper](https://github.com/walpolea/NetGrouper) ⭐ 26 | 🐛 0 | 🌐 ActionScript | 📅 2013-02-27 - Wrapper for NetGroup and RTMFP Multicasting abilities to create quick P2P multiplayer games over local networks or Adobe Cirrus.
 * [P2Plocal](https://github.com/palkan/as3_p2plocal) ⭐ 25 | 🐛 0 | 🌐 ActionScript | 📅 2018-05-07 - Local RTMFP connections.
 * [Android-Flash-P2P](https://github.com/beautifycode/Android-Flash-P2P) ⭐ 16 | 🐛 0 | 🌐 ActionScript | 📅 2010-09-12 - P2P Communication between a Client.swf and an Android Device with AIR.
 * [GroupP2P](https://github.com/oohazard/GroupP2P) ⭐ 2 | 🐛 0 | 🌐 ActionScript | 📅 2010-11-21 - P2P-based netgroup.
 * [P2Pmessaging](https://github.com/dreamsocket/actionscript-p2p_messaging) ⭐ 1 | 🐛 0 | 🌐 ActionScript | 📅 2012-04-03 - Simple messaging framework for doing P2P in Flash.
+* [HydraP2P](https://github.com/devboy/HydraP2P) - Simplifies the peer-to-peer API introduced in Flash Player 10.1.
 
 #### Sockets
 
 * [AS3WebSocket](https://github.com/theturtle32/AS3WebSocket) ⭐ 251 | 🐛 8 | 🌐 ActionScript | 📅 2016-09-22 - WebSocket client implementation for the final WebSocket Draft RFC6455.
-* [FlashSocket.IO](https://github.com/simb/FlashSocket.IO) ⭐ 208 | 🐛 13 | 🌐 ActionScript | 📅 2016-09-22 - Clients connect to Socket.IO servers from AS3/AIR clients.
+* [FlashSocket.IO](https://github.com/simb/FlashSocket.IO) ⭐ 209 | 🐛 13 | 🌐 ActionScript | 📅 2016-09-22 - Clients connect to Socket.IO servers from AS3/AIR clients.
 * [Socket.io-flash](https://github.com/sinnus/socket.io-flash) ⭐ 45 | 🐛 4 | 🌐 ActionScript | 📅 2013-08-23 - Communication to Socket.IO v.0.8+ servers.
 * [Socket.io](https://github.com/ascorbic/socket-io-actionscript) ⭐ 36 | 🐛 0 | 🌐 ActionScript | 📅 2010-12-02 - Socket.IO Actionscript 3 client.
 * [SmartSocket](https://github.com/XaeroDegreaz/SmartSocket) ⭐ 15 | 🐛 1 | 🌐 ActionScript | 📅 2012-05-26 - SmartSocket is a Java and PHP socket server engine, to make creating multi-user applications quick and painless.
@@ -578,7 +578,7 @@ Contributions welcome. To add a useful project simply create an [Issue](https://
 
 #### Emulators
 
-* [NES Emulator](https://github.com/nesbox/emulator) ⭐ 660 | 🐛 91 | 🌐 ActionScript | 📅 2015-08-02 - Emulator of NES, Super Nintendo, Sega Mega Drive, GameBoy video consoles.
+* [NES Emulator](https://github.com/nesbox/emulator) ⭐ 665 | 🐛 91 | 🌐 ActionScript | 📅 2015-08-02 - Emulator of NES, Super Nintendo, Sega Mega Drive, GameBoy video consoles.
 * [Commodore 64 Emulator](https://github.com/claus/fc64) ⚠️ Archived - A low level Commodore 64 emulator written in Actionscript 3.
 * [8080 Emulator](https://github.com/ozipi/As3_SpaceInvaders_Emulator) ⭐ 7 | 🐛 0 | 🌐 ActionScript | 📅 2009-12-08 - An actionscript 3 space invaders emulator based on the intel 8080 processor.
 * [8-bit VM](https://github.com/OutOfTheVoid/AS3-8-bit-VM) ⭐ 6 | 🐛 0 | 🌐 ActionScript | 📅 2012-11-22 - An eight bit virtual machine written in actionscript.
@@ -662,7 +662,7 @@ Contributions welcome. To add a useful project simply create an [Issue](https://
 
 #### Analytics ANE
 
-* [Chartboost](https://github.com/ChartBoost/air) ⭐ 42 | 🐛 2 | 🌐 ActionScript | 📅 2015-07-29 - ANE for the Chartboost SDK with compile scripts.
+* [Chartboost](https://github.com/ChartBoost/air) ⭐ 41 | 🐛 2 | 🌐 ActionScript | 📅 2015-07-29 - ANE for the Chartboost SDK with compile scripts.
 * [Testflight](https://github.com/jlopez/ane-testflight) ⭐ 25 | 🐛 5 | 🌐 ActionScript | 📅 2012-12-03 - Apple TestFlight ANE.
 * [Admob](https://github.com/myflashlab/Admob-ANE) ⚠️ Archived - Admob ANE.
 * [UMAnalytics](https://github.com/ColerYu/ANE-UMAnalytics) ⭐ 11 | 🐛 3 | 🌐 ActionScript | 📅 2015-01-17 - ANE for UMAnalytics SDK (iOS and Android).
@@ -674,4 +674,4 @@ Contributions welcome. To add a useful project simply create an [Issue](https://
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-30._

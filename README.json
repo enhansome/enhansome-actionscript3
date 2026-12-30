@@ -162,7 +162,7 @@
                 "open_issues": 2,
                 "owner": "tuarua",
                 "repo": "FreSharp",
-                "stars": 51,
+                "stars": 50,
                 "topics": [
                   "actionscript",
                   "adobe-air",
@@ -203,7 +203,7 @@
                 "open_issues": 19,
                 "owner": "robotlegs",
                 "repo": "robotlegs-framework",
-                "stars": 962,
+                "stars": 959,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:48:13.693Z"
@@ -353,11 +353,11 @@
                 "id": 2097941,
                 "language": "ActionScript",
                 "license": "NOASSERTION",
-                "last_commit": "2026-10-10T18:06:19Z",
+                "last_commit": "2026-12-11T17:23:59Z",
                 "open_issues": 96,
                 "owner": "Gamua",
                 "repo": "Starling-Framework",
-                "stars": 3131,
+                "stars": 3146,
                 "topics": [
                   "actionscript",
                   "adobe-air",
@@ -386,7 +386,7 @@
                 "open_issues": 169,
                 "owner": "feathersui",
                 "repo": "feathersui-starling",
-                "stars": 913,
+                "stars": 912,
                 "topics": [
                   "actionscript",
                   "actionscript-3",
@@ -418,7 +418,7 @@
                 "open_issues": 18,
                 "owner": "swiz",
                 "repo": "swiz-framework",
-                "stars": 225,
+                "stars": 224,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:48:13.693Z"
@@ -460,7 +460,7 @@
                 "open_issues": 2,
                 "owner": "AS3Commons",
                 "repo": "as3commons-ui",
-                "stars": 61,
+                "stars": 62,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:48:13.693Z"
@@ -614,7 +614,7 @@
                 "open_issues": 1,
                 "owner": "jadbox",
                 "repo": "IsoHill-Game-Engine",
-                "stars": 102,
+                "stars": 101,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:48:13.693Z"
@@ -752,7 +752,7 @@
                 "open_issues": 19,
                 "owner": "AlternativaPlatform",
                 "repo": "Alternativa3D",
-                "stars": 380,
+                "stars": 379,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:48:13.693Z"
@@ -843,7 +843,7 @@
                 "open_issues": 3,
                 "owner": "greensock",
                 "repo": "GreenSock-AS3",
-                "stars": 427,
+                "stars": 428,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:48:13.693Z"
@@ -892,7 +892,7 @@
                 "open_issues": 9,
                 "owner": "robertpenner",
                 "repo": "as3-signals",
-                "stars": 1063,
+                "stars": 1060,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:48:13.693Z"
@@ -1074,7 +1074,7 @@
                 "open_issues": 21,
                 "owner": "drewbourne",
                 "repo": "hamcrest-as3",
-                "stars": 176,
+                "stars": 175,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:48:13.693Z"
@@ -1116,7 +1116,7 @@
                 "open_issues": 0,
                 "owner": "Stray",
                 "repo": "RobotEyes",
-                "stars": 48,
+                "stars": 47,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:48:13.693Z"
@@ -1394,7 +1394,7 @@
                 "open_issues": 0,
                 "owner": "pol2095",
                 "repo": "Feathers-Extension-Tabbed-Application",
-                "stars": 11,
+                "stars": 10,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:48:13.693Z"
@@ -1499,7 +1499,7 @@
                 "open_issues": 0,
                 "owner": "pol2095",
                 "repo": "Feathers-Extension-ZoomableControl",
-                "stars": 4,
+                "stars": 3,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:48:13.693Z"
@@ -1569,7 +1569,7 @@
                 "open_issues": 0,
                 "owner": "evan-liu",
                 "repo": "xrope",
-                "stars": 34,
+                "stars": 35,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:48:13.693Z"
@@ -2578,7 +2578,7 @@
                 "open_issues": 1,
                 "owner": "Gamua",
                 "repo": "Starling-Extension-Particle-System",
-                "stars": 324,
+                "stars": 323,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:48:13.693Z"
@@ -2599,7 +2599,7 @@
                 "open_issues": 0,
                 "owner": "richardlord",
                 "repo": "Flint",
-                "stars": 260,
+                "stars": 259,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:48:13.693Z"
@@ -2798,11 +2798,11 @@
                 "id": 2562751,
                 "language": "Java",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T00:13:51Z",
-                "open_issues": 0,
+                "last_commit": "2026-12-30T02:50:31Z",
+                "open_issues": 1,
                 "owner": "zxing",
                 "repo": "zxing",
-                "stars": 34374,
+                "stars": 34420,
                 "topics": [
                   "android",
                   "barcode",
@@ -2965,7 +2965,7 @@
                 "open_issues": 4,
                 "owner": "SFBTom",
                 "repo": "as3sfxr",
-                "stars": 100,
+                "stars": 101,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:48:13.693Z"
@@ -3177,17 +3177,23 @@
               "children": [],
               "repo_info": {
                 "archived": false,
-                "description": "f4Player :: Open Source AS3 Flash Video Player",
-                "homepage": "http://gokercebeci.com/dev/f4player",
+                "description": "Zero-dependency HTML5 video player Web Component (<f4-player>) with HLS/FLV adapters + coss ui, shadcn/ui, and React Spectrum 2 components.",
+                "homepage": "https://gokerdev.github.io/f4player/",
                 "id": 2748283,
-                "language": "ActionScript",
-                "license": "GPL-3.0",
-                "last_commit": "2018-12-25T15:40:34Z",
-                "open_issues": 7,
+                "language": "TypeScript",
+                "license": "MIT",
+                "last_commit": "2026-12-29T01:15:21Z",
+                "open_issues": 0,
                 "owner": "gokerDEV",
                 "repo": "f4player",
                 "stars": 117,
-                "topics": []
+                "topics": [
+                  "hls",
+                  "html5-video",
+                  "typescript",
+                  "video-player",
+                  "web-components"
+                ]
               },
               "first_seen": "2026-08-28T12:48:13.693Z"
             },
@@ -3835,7 +3841,7 @@
                 "open_issues": 1,
                 "owner": "kakenbok",
                 "repo": "Jakute-Styling-Engine",
-                "stars": 10,
+                "stars": 11,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:48:13.693Z"
@@ -4562,7 +4568,7 @@
                 "open_issues": 0,
                 "owner": "imcj",
                 "repo": "as3abc",
-                "stars": 5,
+                "stars": 6,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:48:13.693Z"
@@ -4764,7 +4770,7 @@
                 "open_issues": 3,
                 "owner": "greensock",
                 "repo": "GreenSock-AS3",
-                "stars": 427,
+                "stars": 428,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:48:13.693Z"
@@ -5207,27 +5213,6 @@
             },
             {
               "node_type": "item",
-              "title": "HydraP2P",
-              "description": "Simplifies the peer-to-peer API introduced in Flash Player 10.1.",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "HydraP2P is an ActionScript 3 library aiming to simplify the peer-to-peer API introduced in Flash Player 10.1",
-                "homepage": "devboy.org",
-                "id": 789875,
-                "language": "ActionScript",
-                "license": null,
-                "last_commit": "2011-04-18T19:05:02Z",
-                "open_issues": 1,
-                "owner": "devboy",
-                "repo": "HydraP2P",
-                "stars": 92,
-                "topics": []
-              },
-              "first_seen": "2026-08-28T12:48:13.693Z"
-            },
-            {
-              "node_type": "item",
               "title": "HLS-P2P",
               "description": "Flash OSMF based hybrid cdn&p2p hls solution.",
               "children": [],
@@ -5242,7 +5227,7 @@
                 "open_issues": 1,
                 "owner": "lava-tech",
                 "repo": "hls-p2p",
-                "stars": 89,
+                "stars": 88,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:48:13.693Z"
@@ -5396,7 +5381,7 @@
                 "open_issues": 13,
                 "owner": "simb",
                 "repo": "FlashSocket.IO",
-                "stars": 208,
+                "stars": 209,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:48:13.693Z"
@@ -6518,7 +6503,7 @@
                 "open_issues": 91,
                 "owner": "nesbox",
                 "repo": "emulator",
-                "stars": 660,
+                "stars": 665,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:48:13.693Z"
@@ -6539,7 +6524,7 @@
                 "open_issues": 0,
                 "owner": "claus",
                 "repo": "fc64",
-                "stars": 69,
+                "stars": 68,
                 "topics": [
                   "6502",
                   "6510",
@@ -6999,7 +6984,7 @@
                 "open_issues": 0,
                 "owner": "myflashlab",
                 "repo": "AR-ANE-Samples",
-                "stars": 41,
+                "stars": 40,
                 "topics": [
                   "actionscript",
                   "adobe-air",
@@ -7181,7 +7166,7 @@
                 "open_issues": 0,
                 "owner": "myflashlab",
                 "repo": "zipManager-ANE",
-                "stars": 11,
+                "stars": 10,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:48:13.693Z"
@@ -7783,7 +7768,7 @@
                 "open_issues": 2,
                 "owner": "ChartBoost",
                 "repo": "air",
-                "stars": 42,
+                "stars": 41,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:48:13.693Z"
@@ -7825,7 +7810,7 @@
                 "open_issues": 0,
                 "owner": "myflashlab",
                 "repo": "Admob-ANE",
-                "stars": 13,
+                "stars": 12,
                 "topics": [
                   "admob-ane",
                   "adobe-air",
@@ -7954,7 +7939,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T22:45:15.815Z",
+    "last_updated": "2026-12-30T04:02:05.139Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome libraries and components for ActionScript 3 and Adobe AIR.",
@@ -7966,7 +7951,7 @@
       "open_issues": 2,
       "owner": "robinrodricks",
       "repo": "awesome-actionscript3",
-      "stars": 278,
+      "stars": 279,
       "topics": [
         "actionscript",
         "actionscript3",
