@@ -354,10 +354,10 @@
                 "language": "ActionScript",
                 "license": "NOASSERTION",
                 "last_commit": "2026-12-11T17:23:59Z",
-                "open_issues": 96,
+                "open_issues": 97,
                 "owner": "Gamua",
                 "repo": "Starling-Framework",
-                "stars": 3146,
+                "stars": 3148,
                 "topics": [
                   "actionscript",
                   "adobe-air",
@@ -551,7 +551,7 @@
                 "open_issues": 69,
                 "owner": "useflashpunk",
                 "repo": "FlashPunk",
-                "stars": 395,
+                "stars": 394,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:48:13.693Z"
@@ -2798,11 +2798,11 @@
                 "id": 2562751,
                 "language": "Java",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-30T02:50:31Z",
-                "open_issues": 1,
+                "last_commit": "2027-01-01T18:52:54Z",
+                "open_issues": 0,
                 "owner": "zxing",
                 "repo": "zxing",
-                "stars": 34420,
+                "stars": 34428,
                 "topics": [
                   "android",
                   "barcode",
@@ -5227,7 +5227,7 @@
                 "open_issues": 1,
                 "owner": "lava-tech",
                 "repo": "hls-p2p",
-                "stars": 88,
+                "stars": 89,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:48:13.693Z"
@@ -6503,7 +6503,7 @@
                 "open_issues": 91,
                 "owner": "nesbox",
                 "repo": "emulator",
-                "stars": 665,
+                "stars": 667,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:48:13.693Z"
@@ -7939,7 +7939,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-30T04:02:05.139Z",
+    "last_updated": "2027-01-02T07:42:12.951Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome libraries and components for ActionScript 3 and Adobe AIR.",
